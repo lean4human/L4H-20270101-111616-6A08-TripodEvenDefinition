@@ -9,5 +9,34 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20270101-111616-6A08-TripodEvenDefinition",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "fe9a5e83ef7b96424bfbcbc27099ea7ad7fd1d3a437eda47981db70eb6430b0b",
+      "source": {
+        "revision": "20b17b7ded6cea0f2ebbafcbeddf10046c4ec162",
+        "path": "README.md",
+        "sha256": "71fc5382de19874a53567568d11ec19698dba7227dc479019ade81a05adbfc42",
+        "authors": [
+          "George E. Andrews",
+          "Mohamed El Bachraoui"
+        ],
+        "locator": "Section 3, page 9, equation (3.5)",
+        "prior_credit": "This statement is due to George E. Andrews and Mohamed El Bachraoui."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each choice of signs, the coefficients of the even-center signed tripod series are well defined by equation (3.5), independently of the truncation above each degree.",
+          "title": "The even-center signed tripod series",
+          "value": "Verify the finite representation used by the coefficient statements in this signed family."
+        },
+        "zh": {
+          "statement": "对每组符号，公式（3.5）定义了偶中心带符号三叉分拆级数的系数。结果与该次数之后的截断位置无关。",
+          "title": "偶中心带符号三叉分拆级数",
+          "value": "核验该带符号级数的逐项定义及其有限表示。"
+        }
+      }
+    }
+  }
 }
