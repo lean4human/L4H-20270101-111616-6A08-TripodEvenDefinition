@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "fe9a5e83ef7b96424bfbcbc27099ea7ad7fd1d3a437eda47981db70eb6430b0b",
-      "source": {
-        "revision": "20b17b7ded6cea0f2ebbafcbeddf10046c4ec162",
-        "path": "README.md",
-        "sha256": "71fc5382de19874a53567568d11ec19698dba7227dc479019ade81a05adbfc42",
-        "authors": [
-          "George E. Andrews",
-          "Mohamed El Bachraoui"
-        ],
-        "locator": "Section 3, page 9, equation (3.5)",
-        "prior_credit": "This statement is due to George E. Andrews and Mohamed El Bachraoui."
-      },
       "reading": {
         "en": {
           "statement": "For each choice of signs, the coefficients of the even-center signed tripod series are well defined by equation (3.5), independently of the truncation above each degree.",
@@ -36,7 +23,44 @@
           "title": "偶中心带符号三叉分拆级数",
           "value": "核验该带符号级数的逐项定义及其有限表示。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The leading degree is twice the sum of the two branch indices. Both side products use even exponents and the tower product uses odd exponents. With positive signs this is the defining double sum for the unsigned even-center series on page six.",
+        "correspondence": {
+          "conclusion": "For each choice of signs, the coefficients of the even-center signed tripod series are well defined by equation (3.5), independently of the truncation above each degree.",
+          "correspondence": "The leading degree is twice the sum of the two branch indices. Both side products use even exponents and the tower product uses odd exponents. With positive signs this is the defining double sum for the unsigned even-center series on page six.",
+          "definitions": "Use formal series over the integers, with $(u;q)_r=\\prod_{j=0}^{r-1}(1-uq^j)$ and the coefficientwise infinite version. All signs are in $\\{1,-1\\}$. The ordinary family is $F_{a,b,c}=\\sum_{m,n\\ge0}q^{m+n}/((aq;q)_m(bq;q)_n(cq^{m+n+1};q)_\\infty)$. The even and mixed families are obtained by replacing the denominator in this expression by $(aq^2;q^2)_m(bq^2;q^2)_n(cq^{2m+2n+1};q^2)_\\infty$ and the numerator by $q^{2m+2n}$ and $q^{m+2n}$, respectively.",
+          "hypotheses": "All degrees and summation indices are natural numbers. Signs are positive or negative one. Coefficients are integers.",
+          "reviewer": "site-review-aVMQZaOOIgb6QmdEfvxr0pCjiYlTdPQZWsh2ynPTpng",
+          "scope": "All quantifiers in the source passage are preserved, including lower bounds on degrees and parity restrictions.",
+          "source_statement": "For each choice of signs, the coefficients of the even-center signed tripod series are well defined by equation (3.5), independently of the truncation above each degree."
+        },
+        "dependencies": "The target imports Mathlib's integer formal power series. All infinite source expressions are read at each coefficient degree by a finite sum and product.",
+        "domains": "All degrees and summation indices are natural numbers. Signs are positive or negative one. Coefficients are integers.",
+        "evidence": {
+          "audit_sha256": "d028a3198b606075fed24f28f4a0778ad19093ecc3c4e811454ac68a8999c754",
+          "owner_pull_request": 1,
+          "proposal_sha256": "cf66a379cb003949eedacc0016827bfad70bfccdde2aa883c8e035c416376138"
+        },
+        "nonvacuity": "The constant coefficient of each of the three signed families is one. The stated finite computations reproduce the first eight coefficients.",
+        "preparer": "site-publication-20b17b7ded6cea0f2ebbafcbeddf10046c4ec162",
+        "reviewer": "site-review-aVMQZaOOIgb6QmdEfvxr0pCjiYlTdPQZWsh2ynPTpng",
+        "source_sha256": "71fc5382de19874a53567568d11ec19698dba7227dc479019ade81a05adbfc42",
+        "target_digest": "fe9a5e83ef7b96424bfbcbc27099ea7ad7fd1d3a437eda47981db70eb6430b0b"
+      },
+      "source": {
+        "authors": [
+          "George E. Andrews",
+          "Mohamed El Bachraoui"
+        ],
+        "locator": "Section 3, page 9, equation (3.5)",
+        "path": "README.md",
+        "prior_credit": "This statement is due to George E. Andrews and Mohamed El Bachraoui.",
+        "revision": "20b17b7ded6cea0f2ebbafcbeddf10046c4ec162",
+        "sha256": "71fc5382de19874a53567568d11ec19698dba7227dc479019ade81a05adbfc42"
+      },
+      "state": "ready",
+      "target_digest": "fe9a5e83ef7b96424bfbcbc27099ea7ad7fd1d3a437eda47981db70eb6430b0b"
     }
   }
 }

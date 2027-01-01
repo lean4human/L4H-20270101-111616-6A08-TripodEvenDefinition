@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The monomial weight is twice the sum of indices, so the linear term comes only from the zero pair and its first odd tower factor.",
+      "clause": "even-definition",
+      "conclusion": "Every cutoff at least as large as the degree gives the same coefficient as the source series.",
+      "definitions": "The finite coefficient extractor uses the corresponding side spacing, leading monomial weights and tower factors from the pinned displayed definition.",
+      "dependencies": "The source sum is locally finite in each degree and each omitted tower factor is a unit congruent to one at that degree.",
+      "hypotheses": "Signs lie in the two allowed integer values, and only coefficients at or below the finite cutoff are compared.",
+      "nonvacuity": "The stated sign choices can all be substituted in the integer series. The explicitly checked low-degree values give an instance of the intended domain.",
+      "quantifiers": "All eight sign triples and every requested coefficient of the even-center family.",
+      "scope_and_credit": "Andrews and El Bachraoui give this exact assertion in the frozen source. The stated coefficient comparison keeps the source's full degree range.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "cf66a379cb003949eedacc0016827bfad70bfccdde2aa883c8e035c416376138",
+  "repository": "lean4human/L4H-20270101-111616-6A08-TripodEvenDefinition",
+  "reviewer_operation": "site-review-aVMQZaOOIgb6QmdEfvxr0pCjiYlTdPQZWsh2ynPTpng",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The assigned source proposition concerns all eight sign triples and every requested coefficient of the even-center family. Every cutoff at least as large as the degree gives the same coefficient as the source series. The monomial weight is twice the sum of indices, so the linear term comes only from the zero pair and its first odd tower factor. The Lean clause preserves those restrictions and makes the corresponding assertion on integer coefficients.",
+  "source_digest": "71fc5382de19874a53567568d11ec19698dba7227dc479019ade81a05adbfc42",
+  "target_id": "proposition"
+}
